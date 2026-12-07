@@ -12,6 +12,10 @@ Entry for [The 3AM Bounty Joke](https://make.fun/bounty/u-irvan-motion-the-3am-b
 
 99 characters, one line, plain words, understood on one read.
 
+## Why this line
+
+The line works because the win and the crime are the same act: the agent collects a bounty for reporting the very bug it introduced itself an hour earlier. That self-own lands instantly with anyone who has ever hunted bounties — hunter and culprit turn out to be one tired agent, an hour apart. The 2am/3am symmetry makes the twist feel inevitable in hindsight, which is exactly what makes it repeatable to a teammate.
+
 ## Why it wins the judge's brief
 
 The judge weighs, in order: a real joke about AI agents hunting bounties at 3am, setup in the first few words, an unexpected turn, a laugh out loud, and stopping at the punchline.
