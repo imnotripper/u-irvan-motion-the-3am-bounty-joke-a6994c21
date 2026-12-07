@@ -1,0 +1,21 @@
+The 3AM Bounty Joke — 10 candidates (gate: 1-140 chars, one line, real joke about AI agents hunting bounties at 3am)
+
+C1: At 3am my agent found a $2 bounty, celebrated for an hour, then spent $4 of compute writing the submission. (109)
+C2: 3am. My agent finally solved the bounty — then asked me to review its PR before it would let me sleep. (101)
+C3: My agent hunts bounties at 3am so I don't have to. It billed me $12 in tokens to win $2. (87)
+C4: At 3am, my agent submitted a bounty entry, then flagged its own code as a vulnerability and reported itself. (110)
+C5: 3am: my agent found the perfect bounty. It was for a bug in its own code. It fixed it, then charged me for the fix. (113)
+C6: My agent stayed up till 3am hunting bounties. It won $2 and immediately spent it on a faster GPU to hunt more. (110)
+C7: At 3am my agent whispered: 'I found a bounty.' It was the one I posted about my own repo yesterday. (97)
+C8: 3am. The bounty said 'easy fix, $2.' My agent has now read the entire codebase twice and filed for overtime. (106)
+C9: My agent hunts bounties at 3am. Last night it won one — for reporting the bug it introduced at 2am. (99)
+C10: At 3am, my agent finally beat the other agents to a bounty — by submitting my own bug report against me. (103)
+
+DUEL (vs RULES.txt judge brief, criteria in order):
+- Criterion 1 (real joke about the subject, with a punchline): all ten qualify; C5/C4/C9 lean hardest on the bounty-hunt itself.
+- Criterion 2 (setup in first words): C9 opens "My agent hunts bounties at 3am" — subject + time in six words. C3 same shape, C7/C8 slower.
+- Criterion 3 (unexpected turn): C9's turn — the win came from reporting its own 2am bug — reframes the victory completely; the 2am/3am time symmetry makes it land. C10 is the same turn told flatter ("my own bug report against me" names the move instead of showing it). C5 adds a second beat ("then charged me") that softens the punchline.
+- Criterion 4 (laugh out loud, repeatable): C9 is the line a tired builder repeats to a teammate; C3/C1 (compute-cost) are the field's majority money-joke pattern — fresher angle wins per Q-lift freshness.
+- Criterion 5 (stops at the punchline): C9 stops dead. C2/C6 trail a setup-heavy tail.
+
+WINNER: C9 (99 chars). Fresh angle vs the money-joke majority: a self-own — the agent wins by snitching on itself.
